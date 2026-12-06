@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://babicamir.github.io/sitemap.xml
