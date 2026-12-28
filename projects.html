@@ -3,21 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Projects | Amir Babić</title>
-<meta name="description" content="eGovernment, interoperability and inspection system projects in Bosnia and Herzegovina, international consulting for the World Bank, EU and USAID, and open source cloud tools by Amir Babić.">
+<title>eGovernment, Cloud & Digital Transformation Projects | Amir Babić</title>
+<meta name="description" content="Projects of Amir Babić: commercial cloud work, eGovernment and inspection systems, consulting for the World Bank, EU and USAID, and open source.">
 <link rel="canonical" href="https://babicamir.github.io/projects">
-<meta property="og:type" content="profile">
-<meta property="og:title" content="Projects | Amir Babić">
-<meta property="og:description" content="eGovernment, interoperability and inspection system projects in Bosnia and Herzegovina, international consulting for the World Bank, EU and USAID, and open source cloud tools by Amir Babić.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="eGovernment, Cloud & Digital Transformation Projects | Amir Babić">
+<meta property="og:description" content="Projects of Amir Babić: commercial cloud work, eGovernment and inspection systems, consulting for the World Bank, EU and USAID, and open source.">
 <meta property="og:url" content="https://babicamir.github.io/projects">
-<meta property="og:image" content="https://avatars.githubusercontent.com/babicamir?s=400">
+<meta property="og:image" content="https://babicamir.github.io/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Amir Babić, Solution Architect, Cloud & Digital Transformation">
+<meta property="og:site_name" content="Amir Babić">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/style.css">
 
 </head>
 <body>
 <header class="top">
   <a class="brand" href="/">Amir Babić</a>
-  <nav>
+  <nav aria-label="Main">
     <a href="/">Home</a>
     <a href="/experience">Experience</a>
     <a href="/projects" aria-current="page">Projects</a>
@@ -28,8 +34,8 @@
 </header>
 <main class="article">
   <h1>Projects</h1>
-  <p class="tagline">From Amir's personal wiki</p>
-  <p>Between 2009 and today, Amir Babić worked on more than fifteen projects for public institutions and international donors. A common thread runs through them: he built electronic inspection systems in Bosnia and Herzegovina (2010 to 2017), presented that experience in Georgia (2013), designed the e-Inspections concept for Kosovo (2019), and worked on inspection systems again for USAID (2022 to 2023).</p>
+  <p class="tagline">Cloud, eGovernment and digital transformation projects</p>
+  <p>More than fifteen projects for public institutions and international donors since 2009. Electronic inspection systems are the common thread: development in Bosnia and Herzegovina (2010 to 2017), a presentation of that experience in Georgia (2013), the e-Inspections concept for Kosovo (2019), and digital inspections for USAID (2022 to 2023).</p>
 
   <h2 id="commercial">Commercial projects at ROKO Labs and Mistral (Maestral Solutions)</h2>
   <p class="meta">2019 to present · Client names are confidential and cannot be listed.</p>
@@ -50,8 +56,8 @@
   <section class="flagship" id="bims">
     <h3>BIMS: Border Inspection Management System</h3>
     <p class="meta">World Bank and Federal Administration for Inspection Affairs · 2016 to 2017<br>Role: project manager, design and implementation</p>
-    <p><strong>Challenge.</strong> Cross-border control of goods involved slow, paper heavy procedures for importers, shippers and inspectors.</p>
-    <p><strong>What was done.</strong> Business processes and information systems were upgraded and harmonized. Phase 1 developed BIMS, and phase 2 enabled data exchange with other institutions. The data center was upgraded with high availability and a disaster recovery site (Microsoft Server 2012 R2, Hyper-V, EMC storage replication).</p>
+    <p><strong>Challenge.</strong> Cross-border control of goods involved slow, paper-heavy procedures for importers, shippers and inspectors.</p>
+    <p><strong>What was done.</strong> Business processes and information systems were upgraded and harmonized. Phase 1 developed BIMS, and phase 2 enabled data exchange with other institutions. The data center was upgraded with high availability and a disaster recovery site (Windows Server 2012 R2, Hyper-V, EMC storage replication).</p>
     <p><strong>Result.</strong> A faster, simpler border inspection process for all participants, connected to other institutions.</p>
   </section>
   <section class="flagship" id="e-inspector">
@@ -63,9 +69,9 @@
   </section>
   <section class="flagship" id="caricom">
     <h3>CARICOM: Regional public procurement platform</h3>
-    <p class="meta">European Union · Caribbean Community, Jamaica and Barbados · 2017 · implemented by Eurosupport (Fineurop Support, Milan)<br>Role: Non Key Expert, short term ICT expert for hardware</p>
+    <p class="meta">European Union · Caribbean Community, Jamaica and Barbados · 2017 · implemented by Eurosupport (Fineurop Support, Milan)<br>Role: Non-Key Expert, short-term ICT expert for hardware</p>
     <p><strong>Challenge.</strong> The project Development and Implementation of the Infrastructure for an Integrated CARICOM Single Market and Economy (CSME) Procurement Market needed a reliable technical platform for a regional public procurement notice board.</p>
-    <p><strong>What was done.</strong> Technical advice to the CARICOM Secretariat on establishing the CPPNB, and supervision of the installation, configuration and testing of the hardware and software platform at the primary and secondary sites.</p>
+    <p><strong>What was done.</strong> Technical advice to the CARICOM Secretariat on establishing the Community Public Procurement Notice Board (CPPNB), and supervision of the installation, configuration and testing of the hardware and software platform at the primary and secondary sites.</p>
     <p><strong>Result.</strong> Both sites were verified to run reliably and fully in line with the technical specifications.</p>
   </section>
   <section class="flagship" id="kosovo">
@@ -97,7 +103,7 @@
 
   <h2 id="open-source">Cloud and open source</h2>
   <h3><a href="https://github.com/babicamir/terraform-aws-vpn-client">terraform-aws-vpn-client</a></h3>
-  <p>A Terraform module for AWS Client VPN with mutual (certificate) authentication. It generates the CA, server and client certificates, stores them in AWS Certificate Manager and SSM Parameter Store, and delivers a ready to use <code>.ovpn</code> file per user to S3. Users are added or removed through a single variable. Published on the <a href="https://registry.terraform.io/modules/babicamir/vpn-client/aws/latest">Terraform Registry</a> as <code>babicamir/vpn-client/aws</code>, with more than 17,000 downloads.</p>
+  <p>A Terraform module for AWS Client VPN with mutual (certificate) authentication. It generates the CA, server and client certificates, stores them in AWS Certificate Manager and SSM Parameter Store, and delivers a ready-to-use <code>.ovpn</code> file per user to S3. Users are added or removed through a single variable. Published on the <a href="https://registry.terraform.io/modules/babicamir/vpn-client/aws/latest">Terraform Registry</a> as <code>babicamir/vpn-client/aws</code>, with more than 17,000 downloads.</p>
 
 </main>
 <footer class="foot">
